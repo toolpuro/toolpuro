@@ -34,4 +34,5 @@ Python · JavaScript · Remotion · FFmpeg · GitHub Actions · Kokoro · Rhubar
 
 [Website](https://toolpuro.com) · [YouTube](https://www.youtube.com/@ToolpuroLabs) ·
 [TikTok](https://www.tiktok.com/@toolpuro) · [Instagram](https://www.instagram.com/toolpuro) ·
-[Podcast on Spotify](https://open.spotify.com/show/49Mvpfhmpnw9IFCAcdlAjV)
+[Podcast on Spotify](https://open.spotify.com/show/49Mvpfhmpnw9IFCAcdlAjV) ·
+[LinkedIn](https://www.linkedin.com/in/joelpaakkinen)
