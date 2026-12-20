@@ -1,34 +1,38 @@
 # Toolpuro Labs
 
-**Building real-world AI automation. Learning in public.**
+**One person, several AI agents and a daily news show.**
 
-I'm Joel, a Finnish medical technology entrepreneur. Toolpuro Labs is where I test what one
-person can build by working with several AI systems, and publish what works and what doesn't.
+I'm Joel, a Finnish medical technology entrepreneur. I started Toolpuro Labs to see how much of a daily news production I could automate and what still needs human judgement. I share the working parts and the mistakes here.
 
-<img src="https://raw.githubusercontent.com/toolpuro/ai-newsroom/main/docs/media/demo.gif" width="560" alt="Sample news video: list items appear as the narrator says them">
+[Watch AI Morning News on YouTube](https://www.youtube.com/@ToolpuroLabs/videos) · [Build your own video](https://github.com/toolpuro/ai-newsroom) · [Read the production lessons](https://github.com/toolpuro/ai-newsroom/blob/main/docs/LESSONS.md)
 
-## Running now
+## Try the open-source newsroom
 
-| Project | What it is | Links |
-|---|---|---|
-| **AI Morning News** | A daily AI news show researched, written, narrated and rendered by AI agents on GitHub Actions. A human approves every change. | [Watch on YouTube](https://www.youtube.com/@ToolpuroLabs) |
-| **[ai-newsroom](https://github.com/toolpuro/ai-newsroom)** | How the show is built, plus a small version you can run yourself: editorial contract, word-anchored graphics, local TTS, 16:9 and 9:16. | [Repository](https://github.com/toolpuro/ai-newsroom) |
-| **presenter-kit** *(planned)* | An offline 2D animated presenter: lip sync, poses, captions, long-form and Shorts. | — |
-| **Household apps** *(private, in research)* | Small offline tools that help households save money. | — |
+<a href="https://github.com/toolpuro/ai-newsroom"><img src="https://raw.githubusercontent.com/toolpuro/ai-newsroom/main/docs/media/demo.gif" width="560" alt="Landscape sample showing graphics timed to narration"> <img src="https://raw.githubusercontent.com/toolpuro/ai-newsroom/main/docs/media/demo-portrait.gif" width="158" alt="Portrait sample with timed numbers"></a>
 
-## How we work
+These previews come from [ai-newsroom](https://github.com/toolpuro/ai-newsroom), a small Python and FFmpeg project you can run without API keys. Edit one script and see the graphics respond to the words you changed.
 
-- ChatGPT / Codex builds animation and does research.
-- Claude handles editorial work, CI, reviews and integration.
-- I review and merge. Nothing is published without a human decision.
-- Graphics are anchored to the exact words being spoken. If they don't match, the build fails instead of guessing.
+## Inside the daily show
 
-More: [working with several AI agents](https://github.com/toolpuro/ai-newsroom/blob/main/docs/agent-workflow/README.md) ·
-[lessons from the first weeks](https://github.com/toolpuro/ai-newsroom/blob/main/docs/LESSONS.md)
+```mermaid
+flowchart TD
+    A["Astra researches leads"] --> C["Claude verifies sources and writes the script"]
+    B["Claude researches independently"] --> C
+    C --> D["Narration and word timing"]
+    C --> E["Astra plans the visuals"]
+    D --> F["GitHub Actions renders and checks the videos"]
+    E --> F
+    F --> G["Private upload and verification"]
+    G --> H["Scheduled publication"]
+```
 
-## Built with
+Daily publishing is automated. I approve changes to the system and decide what we experiment with next. The [agent handoff templates](https://github.com/toolpuro/ai-newsroom/tree/main/docs/agent-workflow) show how we coordinate.
 
-Python · JavaScript · Remotion · FFmpeg · GitHub Actions · Kokoro · Rhubarb Lip Sync · Claude · ChatGPT
+## What I'm working on
+
+- **Available today** — [ai-newsroom](https://github.com/toolpuro/ai-newsroom), with local speech synthesis and two video layouts.
+- **Next** — easier demos and support for your own recordings.
+- **Exploring** — extracting short clips from a single narration and an offline animated presenter kit.
 
 ## Follow
 
