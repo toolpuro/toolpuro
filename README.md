@@ -30,8 +30,8 @@ Daily publishing is automated. I approve changes to the system and decide what w
 
 ## What I'm working on
 
-- **Available today** — [ai-newsroom](https://github.com/toolpuro/ai-newsroom), with local speech synthesis and two video layouts.
-- **Next** — easier demos and support for your own recordings.
+- **Available today** — [ai-newsroom](https://github.com/toolpuro/ai-newsroom), with local speech synthesis, support for your own WAV or MP3 recordings, and two video layouts.
+- **Next** — easier demos and setup.
 - **Exploring** — extracting short clips from a single narration and an offline animated presenter kit.
 
 ## Follow
